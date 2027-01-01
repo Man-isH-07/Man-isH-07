@@ -1,11 +1,12 @@
-<!-- Header Banner -->
+<!-- Header -->
+<h1 align="center">Manish Dhaye</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:312e81&height=190&section=header&text=Manish%20Dhaye&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%2F%20Cloud%20Engineer%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform%20%E2%80%A2%20AWS%20%26%20GCP&descSize=16&descAlignY=58&animation=fadeIn" alt="Manish Dhaye Banner" width="100%" />
+  <strong>DevOps / Cloud Engineer</strong> • Kubernetes • Terraform • Argo CD • AWS & GCP
 </p>
 
 <!-- Animated Role Line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=80%2B+Microservices+on+AWS+EKS+%26+GCP;GitOps+with+Argo+CD+%26+Terraform+IaC;CI%2FCD+Pipelines+%E2%80%A2+2-3h+Manual+%E2%86%92+%3C10+mins;Dual+AWS+Certified+(Cloud+%26+AI+Practitioner)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=640&lines=80%2B+Microservices+on+AWS+EKS+%26+GCP;GitOps+with+Argo+CD+%26+Terraform+IaC;CI%2FCD+Pipelines+%E2%80%A2+2%E2%80%933h+Manual+%E2%86%92+%3C10+mins;Dual+AWS+Certified+(Cloud+%26+AI)" alt="Typing SVG" />
 </p>
 
 <!-- Quick Links & Credentials -->
@@ -71,8 +72,4 @@ certifications:
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Man-isH-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=Man-isH-07&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:312e81&height=90&section=footer" width="100%" />
 </p>
