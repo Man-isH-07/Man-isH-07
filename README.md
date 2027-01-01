@@ -1,43 +1,78 @@
-
-[![MasterHead](https://media.licdn.com/dms/image/C4E12AQGCWDIkqZ_x2A/article-cover_image-shrink_600_2000/0/1642425545585?e=2147483647&v=beta&t=yBtBuTOnNhvFL3lPfLhjZbfhIPrVqGGUul5dqUPgpQc)](Hello)
-<h1 align="center">Hi 👋, I'm Manish</h1>
-<h3 align="center">C | C++ | Core JAVA | DSA | Web Developer | Data Science & Analytics |</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=man-ish-07&label=Profile%20views&color=0e75b6&style=flat" alt="man-ish-07" /> </p>
-
-<p align="center"> <img alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"> </p>
-
-- 🔭 I’m currently working on  **AI**
-
-- 🌱 I’m currently learning  **-------**
-
-- 👨‍💻 All of my projects are available at   [https://github.com/Man-isH-07?tab=repositories](https://github.com/Man-isH-07?tab=repositories)
-
-- 💬 Ask me about   **Django, AI & ML, DSA With C++, Web Development**
-
-- 📫 How to reach me   **manishdhaye07@gmail.com**
-
-- 📄 Know about my experiences   [MyResume](https://drive.google.com/file/d/1lMvlg1jztYYR2jdSH8Z82RcvPe_plEaz/view?usp=sharing)
-
-- ⚡ Fun fact     **You Only Fail When You Stop Trying**
-
-<h2 align="left"><b>Connect with me :</b></h2>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/manish-dhaye/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/manish-dhaye/" height="30" width="40" /></a>
+<!-- Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:312e81&height=190&section=header&text=Manish%20Dhaye&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%2F%20Cloud%20Engineer%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform%20%E2%80%A2%20AWS%20%26%20GCP&descSize=16&descAlignY=58&animation=fadeIn" alt="Manish Dhaye Banner" width="100%" />
 </p>
 
-<h2 align="left"><b>Languages and Tools :</b></h2>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<!-- Animated Role Line -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=80%2B+Microservices+on+AWS+EKS+%26+GCP;GitOps+with+Argo+CD+%26+Terraform+IaC;CI%2FCD+Pipelines+%E2%80%A2+2-3h+Manual+%E2%86%92+%3C10+mins;Dual+AWS+Certified+(Cloud+%26+AI+Practitioner)" alt="Typing SVG" />
+</p>
 
+<!-- Quick Links & Credentials -->
+<p align="center">
+  <a href="https://manishh-dev.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-manish.ops-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/manish-dhaye/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:manishdhaye07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-manishdhaye07%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.credly.com/badges/07db34a7-7ba7-485c-8709-ed16c1353772/public_url">
+    <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+  </a>
+  <a href="https://www.credly.com/badges/0ed4d7b8-794a-4ca8-93ff-2c0575075f81/public_url">
+    <img src="https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified AI Practitioner" />
+  </a>
+</p>
 
+---
 
-<h2 align="left"><b>Statistics :</b></h2>
+### `$ whoami`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=man-ish-07&show_icons=true&locale=en&layout=compact" alt="man-ish-07" /></p>
+```yaml
+role: Software Engineer (DevOps) @ Logituit
+focus:
+  - Running 80+ microservices across AWS EKS & GCP (Kubernetes, Helm, Istio)
+  - GitOps & IaC with Argo CD, Terraform & GitHub Actions
+  - Observability, alerting & FinOps (~45% cloud spend reduction via rightsizing)
+  - Building AI agent & RAG workflows with LangGraph / LangChain
+impact:
+  - Cut manual 2–3 hour deployments down to <10 mins via automated CI/CD
+certifications:
+  - AWS Certified Cloud Practitioner (CLF-C02)
+  - AWS Certified AI Practitioner (AIF-C01)
+```
 
+---
 
-<p><img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=man-ish-07&" alt="man-ish-07" /></p>
+### Featured Architecture & Projects
 
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| [**Zero-Trust GenAI & RAG Platform on EKS**](https://github.com/Man-isH-07/eks-bedrock-llmops-platform) | Zero-Trust Agentic RAG & LLMOps platform on AWS EKS using Terraform (Pod Identity ABAC & PrivateLink to Bedrock), Argo CD GitOps, LiteLLM Gateway, Qdrant, Grafana LGTM + Alloy, and a ₹0 local `kind` runtime | `EKS` `Terraform` `Argo CD` `LangGraph` `Grafana` |
+| [**Multi-Protocol Health Microservice**](https://github.com/manishh-07/Multi-Protocol-Microservice-REST_gRPC_SSE_FastAPI) | Centralized health monitor serving REST (FastAPI), gRPC, and SSE simultaneously | `FastAPI` `gRPC` `SSE` `Docker` `Kubernetes` |
+| [**Advanced Task Manager**](https://github.com/Man-isH-07/TMS_using_Django_Celery_Flower_Redis_PostgreSQL) | Full-stack task manager with scheduled activation, Redis caching, Celery workers, and Flower monitoring | `Django` `Celery` `Redis` `PostgreSQL` `Docker` |
+| [**Mastodon Identity Service**](https://github.com/manishh-07/mastodon-identity-service) | Automated FastAPI service for Mastodon account creation, OAuth tokens, and password management | `FastAPI` `Docker` `OAuth` `Python` |
 
+---
 
+### Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,gcp,kubernetes,terraform,docker,githubactions,python,fastapi,django,grafana,prometheus,postgres,redis,linux,git&perline=8" alt="Tech Stack" />
+</p>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Man-isH-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Man-isH-07&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4c1d95,100:312e81&height=90&section=footer" width="100%" />
+</p>
