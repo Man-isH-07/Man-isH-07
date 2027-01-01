@@ -1,4 +1,7 @@
 <!-- Header -->
+<p align="center">
+  <img src="./my-avatar.png" width="120" alt="Manish Dhaye" />
+</p>
 <h1 align="center">Manish Dhaye</h1>
 <p align="center">
   <strong>DevOps / Cloud Engineer</strong> • Kubernetes • Terraform • Argo CD • AWS & GCP
